@@ -1,0 +1,8 @@
+.calendar { margin: 20px 0; }
+.calendar-row.header { display: flex; }
+.calendar-header { flex: 1; font-weight: bold; padding: 4px; text-align: center; }
+.calendar-grid { border: 1px solid #eee; }
+.calendar-cell { border: 1px solid #ececec; background: #fff; position: relative; min-height: 60px; padding:4px; }
+.calendar-cell.today { background: #e2f2ff; border-color:#88cdf4; }
+.calendar-cell.selected { background: #fbffe2; border-color: #ffef88 !important;}
+#root { width: 100%; }
