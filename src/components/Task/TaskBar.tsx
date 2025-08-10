@@ -11,7 +11,7 @@ type Props = {
 };
 
 
-export default function TaskBar({ task, day, onTaskMove, onTaskResize }: Props) {
+export default function TaskBar({ task, day }: Props) {
   const categoryColors: { [c: string]: { bg: string, border: string } } = {
     'To Do': { bg: '#E3F2FD', border: '#2196F3' },
     'In Progress': { bg: '#FFF3E0', border: '#FF9800' },
